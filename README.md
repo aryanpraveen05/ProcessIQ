@@ -1,5 +1,7 @@
 # ProcessIQ
 
+[Explore ProcessIQ](https://processiq-delta.vercel.app) · Select **Explore Demo** to start.
+
 A business analyst portfolio application for mapping workflows, assessing changes and presenting an investment decision. Visitors can explore a complete example without registering.
 
 ![ProcessIQ dashboard with illustrative invoice projections](docs/dark-mode/01-dashboard.png)

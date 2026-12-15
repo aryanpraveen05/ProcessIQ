@@ -1,5 +1,5 @@
 # ProcessIQ | Release review
-15 December 2026 · Local release candidate · Publication pending
+15 December 2026 · [Explore ProcessIQ](https://processiq-delta.vercel.app) · Public release
 [Portfolio case study — Should Finance pilot automated invoice matching?](11-case-study.md)
 
 

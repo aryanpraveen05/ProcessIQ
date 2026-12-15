@@ -4,7 +4,7 @@
 
 39 automated tests and one isolated Chrome journey passed, with zero failures. The clean local build used locked dependencies and Node 24. The journey covered all seven pages, the populated demo, project changes, scenario comparison, financial projections, backup, restore and PDF export. A second tab edited an activity description. The first tab prompted for a reload and displayed the saved change. No page exceptions or external HTTP requests were detected on the main journey. The downloaded five-page test PDF contained the edited narrative, $5,000 net savings and 200% three-year ROI. Test downloads are excluded from the repository.
 
-This evidence covers sequential edits in two tabs. Simultaneous edits are not merged. Public hosting checks remain pending. These automated checks do not count as manual acceptance.
+This evidence covers sequential edits in two tabs. Simultaneous edits are not merged. The same automated journey subsequently passed against the live HTTPS site in a fresh Chrome profile. The five-page download contained the edited narrative, $6,000 realized savings, $5,000 annual net savings and 200% three-year ROI. The title and favicon matched the release. These automated checks do not count as manual acceptance.
 
 ## Earlier engineering verification · 15 December 2026
 
