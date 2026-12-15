@@ -1,0 +1,203 @@
+.case-tabs,
+.case-actions,
+.doc-tools a {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.case-tabs {
+  border-bottom: 1px solid var(--edge);
+}
+.case-tabs button {
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  padding: 10px 14px;
+}
+.case-tabs [aria-pressed="true"] {
+  color: var(--light);
+  border-color: var(--light);
+}
+.case-editor {
+  display: grid;
+  gap: 15px;
+}
+.case-top,
+.case-work small,
+.chapter > .row:first-child,
+.doc-tools {
+  font-size: 12px;
+  color: var(--muted);
+}
+.case-work {
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.case-work .contents {
+  display: block;
+  padding: 14px 10px;
+}
+.contents h2 {
+  margin: 5px 10px 15px;
+}
+.contents button {
+  width: 100%;
+  text-align: left;
+  justify-content: flex-start;
+  font-size: 12px;
+  color: var(--ink);
+  padding: 10px;
+  align-items: baseline;
+}
+.contents button span {
+  font-size: 10px;
+  color: var(--soft);
+}
+.contents [aria-current] {
+  background: var(--selected);
+  color: var(--light);
+}
+.chapter h2 {
+  font-size: 21px;
+  margin: 12px 0 24px;
+}
+.chapter label,
+.case-editor label {
+  font-weight: 560;
+  font-size: 12px;
+  color: var(--ink);
+}
+.case-editor :is(input, select, textarea) {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 420;
+}
+.case-editor textarea {
+  resize: vertical;
+}
+.chapter details,
+.case-help,
+.case-entry {
+  background: var(--raised);
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+}
+.chapter table {
+  margin-top: 18px;
+  width: 100%;
+  font-size: 12px;
+}
+.chapter td {
+  padding: 10px 9px;
+  border-bottom: 1px solid var(--edge);
+  overflow-wrap: anywhere;
+}
+.chapter tr:first-child {
+  background: var(--raised);
+  font-weight: 600;
+}
+.chapter-foot {
+  border-top: 1px solid var(--edge);
+  margin-top: 22px;
+  padding-top: 13px;
+}
+.case-list > button {
+  margin: 14px 0;
+}
+.entry-grid {
+  display: grid;
+  gap: 13px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 8px;
+}
+.case-alert {
+  background: #372a18;
+  padding: 12px 15px;
+  color: var(--warning) !important;
+  border-radius: 7px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.doc-tools {
+  position: sticky;
+  top: 0;
+  background: var(--app);
+  padding: 9px 0;
+  z-index: 2;
+}
+.finance .doc-tools .primary {
+  color: var(--ink);
+  border-radius: 7px;
+}
+.paper-stack canvas {
+  display: block;
+  width: min(100%, 800px);
+  height: auto;
+  margin: 12px auto 24px;
+  box-shadow: none;
+}
+@media (max-width: 860px) {
+  .case-work {
+    grid-template-columns: 1fr;
+  }
+  .case-work .contents {
+    max-height: 178px;
+    overflow: auto;
+  }
+  .entry-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  body:has(.paper-stack canvas),
+  body:has(.paper-stack canvas)
+    :is(
+      .shell,
+      main,
+      .content,
+      .finance,
+      .case-editor,
+      .preview-wrap,
+      .paper-stack
+    ) {
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    background: white;
+  }
+  body:has(.paper-stack canvas)
+    :is(
+      aside,
+      header,
+      .storage,
+      .doc-tools,
+      .finance > :not(.case-editor),
+      .case-editor > :not(.preview-wrap)
+    ) {
+    display: none !important;
+  }
+  .paper-stack canvas {
+    display: block;
+    width: 209.9mm;
+    height: 296.8mm;
+    box-shadow: none;
+    break-after: page;
+    margin: 0;
+  }
+  .paper-stack canvas:last-child {
+    break-after: auto;
+  }
+}

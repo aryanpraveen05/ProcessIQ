@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+dist-check/
+.env*
+.vercel/
+*.log
+qa-reference.pdf
+purple.png
+coverage/
+*.tsbuildinfo
+
+# Duplicate dashboard capture, canonical version is in docs/dark-mode/
+/docs/dashboard.png

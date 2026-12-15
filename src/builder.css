@@ -1,0 +1,357 @@
+.builder {
+  height: calc(100dvh - 66px);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  background: var(--surface);
+  min-height: 520px;
+}
+.builder-top,
+.totals,
+.type-name,
+.saved,
+.activity,
+.kind,
+.hint {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.builder-top {
+  padding: 14px 22px;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.builder-top select {
+  max-width: 52%;
+  font-size: 17px;
+  font-weight: 640;
+  letter-spacing: -0.4px;
+  border: none;
+  padding: 7px 6px;
+  background: var(--raised);
+  color: var(--ink);
+  text-overflow: ellipsis;
+}
+.saved {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 12px;
+  gap: 5px;
+}
+.saved svg {
+  color: var(--positive);
+}
+.workarea {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr) 286px;
+  min-height: 0;
+  position: relative;
+}
+.workarea section {
+  padding: 20px 16px;
+  overflow: auto;
+  background: var(--surface);
+}
+.builder h2 {
+  font-size: 15px;
+  letter-spacing: -0.3px;
+}
+.builder p {
+  font-size: 12px;
+}
+.palette {
+  border-right: 1px solid var(--line);
+}
+.palette > p {
+  margin: 6px 0 20px;
+}
+.palette button {
+  width: 100%;
+  margin-bottom: 10px;
+  border: 1px solid var(--line);
+  padding: 10px;
+  justify-content: start;
+  color: var(--ink);
+  font-size: 13px;
+  cursor: grab;
+  box-shadow: none;
+}
+.palette button:hover {
+  border-color: var(--accent);
+  background: var(--raised);
+}
+.palette button > svg {
+  margin-left: auto;
+  color: var(--soft);
+  width: 14px;
+}
+.kind {
+  height: 30px;
+  width: 30px;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 7px;
+  color: var(--light);
+  background: var(--selected);
+}
+.kind.Start {
+  color: var(--positive);
+  background: #153229;
+}
+.kind.Decision {
+  color: var(--warning);
+  background: #372a18;
+}
+.kind.End {
+  color: var(--negative);
+  background: #401e29;
+}
+.hint {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  font-weight: 600;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.hint p {
+  font-weight: 400;
+}
+.board {
+  position: relative;
+  min-height: 0;
+  background: var(--app);
+  isolation: isolate;
+}
+.activity {
+  background: var(--surface);
+  border: 1.5px solid var(--edge);
+  border-radius: 10px;
+  box-shadow: none;
+  padding: 12px;
+  width: 232px;
+  min-height: 66px;
+  text-align: left;
+  color: var(--ink);
+  font-size: 14px;
+}
+.activity strong,
+.activity small {
+  display: block;
+  width: 162px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.activity strong {
+  font-weight: 620;
+}
+.activity small {
+  color: var(--soft);
+  font-size: 12px;
+  margin-top: 4px;
+}
+.selected .activity {
+  border-color: var(--light);
+  box-shadow: none;
+}
+.board .react-flow__handle {
+  width: 12px;
+  height: 12px;
+  background: var(--surface);
+  border: 2px solid var(--accent);
+}
+.board .react-flow__handle:hover {
+  background: var(--primary);
+}
+.board .react-flow__edge-path {
+  stroke: var(--light);
+  stroke-width: 1.8;
+}
+.board .react-flow__edge.selected path.react-flow__edge-path {
+  stroke: var(--light);
+  stroke-width: 3;
+}
+.board .react-flow__controls {
+  border-radius: 7px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: none;
+}
+.board .react-flow__controls button {
+  border-radius: 0;
+  width: 32px;
+  height: 32px;
+}
+.inspector {
+  border-left: 1px solid var(--line);
+}
+.inspector .row {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 15px;
+  margin-bottom: 16px;
+  min-height: 38px;
+}
+.inspector .row button {
+  padding: 2px;
+}
+.inspector label {
+  display: block;
+  font-size: 12px;
+  font-weight: 540;
+  color: var(--ink);
+  margin: 13px 0;
+}
+.inspector :is(input, textarea, select) {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px 9px;
+  font-weight: 430;
+  font-size: 13px;
+}
+.type-name {
+  font-weight: 600;
+  font-size: 13px;
+}
+.remove {
+  color: var(--negative);
+  font-size: 13px;
+  margin-top: 18px;
+}
+.remove:hover {
+  background: #401e29;
+  color: var(--negative);
+}
+.choose,
+.first {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 30px 10px;
+}
+.choose > svg,
+.first > svg {
+  height: 40px;
+  width: 40px;
+  color: var(--light);
+  background: var(--selected);
+  padding: 10px;
+  border-radius: 10px;
+}
+.choose strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+.first {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(90%, 300px);
+  background: var(--raised);
+}
+.first button {
+  margin-top: 6px;
+  font-size: 13px;
+}
+.totals {
+  border-top: 1px solid var(--line);
+  padding: 14px 20px;
+  gap: 10px 24px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 12px;
+}
+.totals b {
+  font-size: 13px;
+  display: inline;
+  margin-left: 4px;
+  color: var(--ink);
+}
+.totals p {
+  margin-left: auto;
+}
+@media (max-width: 1240px) {
+  .workarea {
+    grid-template-columns: 76px minmax(0, 1fr) 246px;
+  }
+  .palette button > svg,
+  .palette button > span:not(.kind),
+  .palette p,
+  .palette h2,
+  .hint {
+    display: none;
+  }
+  .palette button {
+    padding: 6px;
+    justify-content: center;
+  }
+  .totals p {
+    width: 100%;
+  }
+}
+@media (max-width: 900px) {
+  .workarea {
+    grid-template-columns: 68px minmax(0, 1fr);
+  }
+  .workarea .palette {
+    padding: 14px 10px;
+  }
+  .inspector {
+    display: none;
+  }
+  .inspector.shown {
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: min(270px, 75%);
+    box-shadow: none;
+  }
+  .builder-top {
+    padding: 10px;
+  }
+  .builder-top select {
+    font-size: 14px;
+  }
+  .totals {
+    padding: 12px;
+    gap: 7px 14px;
+  }
+}
+@media (max-width: 620px) {
+  .builder-top select {
+    max-width: 100%;
+    width: 100%;
+  }
+  .totals b {
+    display: block;
+    margin: 3px 0 0;
+  }
+  .totals {
+    font-size: 11px;
+  }
+}
+.board .react-flow {
+  color-scheme: light;
+  background: var(--app);
+}
+.board .react-flow__controls button {
+  color: var(--ink);
+  background: var(--surface);
+}
+.board .react-flow__controls button:hover {
+  background: var(--raised);
+}
+.shell aside {
+  z-index: 5;
+}
+@media (max-width: 1010px) {
+  .shell:not(.compact) header button {
+    z-index: 6;
+  }
+}

@@ -1,0 +1,209 @@
+.compare {
+  display: grid;
+  gap: 18px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.compare > * {
+  min-width: 0;
+}
+.compare .row,
+.actions {
+  flex-wrap: wrap;
+}
+.compare .row > div {
+  min-width: 0;
+}
+.compare select {
+  max-width: min(85vw, 400px);
+  text-overflow: ellipsis;
+}
+.compare > .row select {
+  border: none;
+  background: none;
+  padding: 3px 3px 3px 0;
+  font-weight: 520;
+  font-size: 14px;
+}
+.proposal,
+.report {
+  padding: 18px 22px;
+}
+.proposal select {
+  font-size: 15px;
+  font-weight: 590;
+  max-width: 100%;
+  background: var(--app);
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.actions .link {
+  padding: 8px;
+}
+.proposal p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 10px 0 6px;
+}
+.proposal summary {
+  cursor: pointer;
+  color: var(--light);
+  font-weight: 520;
+  font-size: 12px;
+}
+.proposal details div {
+  margin-top: 14px;
+}
+.proposal details p {
+  margin: 3px 0;
+}
+.maps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.maps section {
+  overflow: hidden;
+}
+.map-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 590;
+}
+.future-label,
+.baseline-label {
+  font-size: 12px;
+  font-weight: 640;
+  padding: 4px 8px;
+  border-radius: 5px;
+  color: var(--light);
+  background: var(--selected);
+  white-space: nowrap;
+}
+.future-label {
+  background: #153229;
+  color: var(--positive);
+}
+.mini-map {
+  height: clamp(330px, 43vh, 450px);
+}
+.mini-map > p {
+  text-align: center;
+  padding-top: 120px;
+}
+.mini-map .activity {
+  border-width: 2px;
+}
+.mini-map .activity strong {
+  font-size: 15px;
+}
+.mini-map .react-flow__controls button {
+  height: 26px;
+  width: 26px;
+}
+.report h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+.report table {
+  width: 100%;
+  margin-top: 16px;
+  text-align: right;
+  white-space: nowrap;
+}
+.report :is(th, td) {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--edge);
+}
+.report th {
+  font-weight: 540;
+}
+.report thead {
+  background: var(--raised);
+  color: var(--soft);
+  font-size: 12px;
+}
+.report th:first-child {
+  text-align: left;
+}
+.report th button {
+  margin-left: auto;
+  white-space: normal;
+  min-width: 115px;
+  overflow-wrap: anywhere;
+  max-width: 200px;
+  text-align: right;
+}
+.report .better {
+  color: var(--positive);
+  font-weight: 600;
+  background: #153229;
+}
+.report .worse {
+  color: var(--negative);
+  font-weight: 600;
+  background: #401e29;
+}
+.report .chosen {
+  background: var(--raised);
+}
+.explain {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.builder-top strong.truncate {
+  max-width: 38%;
+}
+@media (max-width: 760px) {
+  .maps {
+    grid-template-columns: 1fr;
+  }
+  .proposal,
+  .report {
+    padding: 15px;
+  }
+  .compare .row {
+    gap: 12px;
+  }
+  .builder-top strong.truncate {
+    max-width: 80%;
+  }
+}
+
+.map-title {
+  flex-wrap: wrap;
+}
+.map-title small {
+  font-size: 12px;
+  margin-left: auto;
+  font-weight: 470;
+  color: var(--light);
+}
+.mini-map .proposal-change .activity {
+  border: 2px solid var(--accent);
+  background: var(--selected);
+  box-shadow: none;
+}
+.mini-map .activity small {
+  font-size: 14px;
+}
+.mini-map .react-flow__handle {
+  pointer-events: none;
+}
+@media (min-width: 761px) {
+  .mini-map {
+    height: clamp(390px, 48vh, 510px);
+  }
+  .map-title {
+    min-height: 62px;
+  }
+}

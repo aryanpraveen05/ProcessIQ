@@ -1,0 +1,47 @@
+✔ empty workflow has no estimates or flags (1.797083ms)
+✔ single path excludes waiting and responds to edits (37.268083ms)
+✔ missing inputs are distinct from measured zeros (0.406709ms)
+✔ invoice branches and rejoined steps count once (3.499833ms)
+✔ cycles, disconnected maps and a separate loop have no execution estimate (1.03525ms)
+✔ inclusive thresholds, priority and manual task rules (0.535875ms)
+✔ department comparison tolerates case and whitespace (0.497333ms)
+✔ Backup round-trip restores the demo forecast, preserving existing projects (7.545583ms)
+✔ Reject invalid backup format, duplicate IDs, broken maps and invalid draft data (1.400417ms)
+✔ An interrupted import rolls back new records (0.990833ms)
+✔ demo PDF has thirteen sections, both process maps, complete data and expected financial values (384.496625ms)
+✔ changes trigger review, calculated text and tables update while analyst sections persist (164.187375ms)
+✔ missing data is explicit and no planning details or returns are invented (120.420291ms)
+✔ project and scenario storage are independent and project cleanup is scoped (1.21ms)
+✔ extended narrative paginates and keeps final recommendation (213.044291ms)
+✔ A name-only project labels missing context in copy and PDF and uses later edits (139.044208ms)
+✔ Custom long activity names stay in the PDF and missing costs suppress estimates (138.4945ms)
+✔ Legacy zero-work markers do not inflate either work category (2.825583ms)
+✔ profitable over three years with a first-year loss (4.803333ms)
+✔ unprofitable cost increase counts fully at zero realization (0.213084ms)
+✔ no investment means undefined ROI and immediate payback only if net positive (0.331375ms)
+✔ zero volume, 1 and 5 year periods and a low realization rate (0.216292ms)
+✔ missing and invalid assumptions are withheld (0.377291ms)
+✔ waiting and fully automated minutes never inflate recovered hours (0.184458ms)
+✔ invoice demo uses 90/10 weighted branches and refuses invalid splits (1.492708ms)
+✔ cycles and disconnected steps do not produce a projection (0.3265ms)
+✔ plans reload separately, retain one dashboard choice and clean up on deletion (0.282959ms)
+✔ decimal amounts at exact break-even do not create a phantom payback (0.253125ms)
+✔ Restore replaces all demo data and preserves every other project key (5.001625ms)
+✔ Editing from an older dashboard keeps newer projects (0.191042ms)
+✔ Blocked save leaves existing details intact (0.153583ms)
+✔ Corrupt index blocks destructive changes (0.117583ms)
+✔ Real active forecast excludes demo and scales with volume (0.720708ms)
+✔ Structural markers have no paid work and are excluded from mode counts (24.308167ms)
+✔ create, duplicate, rename, persist, delete and isolate projects and original (5.712375ms)
+✔ waiting reductions change cycle time and never labor (24.214625ms)
+✔ zero, blank, empty and disconnected (0.718833ms)
+✔ demo branch sums do not become per-execution values (1.16325ms)
+✔ financial cross-check using 360 combinations of independently priced workflows (41.0605ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 39
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1739.074334

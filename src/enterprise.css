@@ -1,0 +1,239 @@
+:root {
+  background: var(--app);
+}
+button,
+.primary,
+.explore7,
+select,
+input,
+textarea {
+  border-radius: 4px;
+}
+aside {
+  padding-inline: 12px;
+  background: var(--raised);
+}
+.brand {
+  font-size: 20px;
+  gap: 10px;
+}
+.brand svg {
+  width: 29px;
+}
+nav small {
+  display: block;
+  margin: 24px 12px 10px;
+  font-size: 11px;
+  letter-spacing: 1.1px;
+  color: var(--soft);
+}
+nav button {
+  font-size: 13px;
+  padding: 11px 12px;
+  margin-bottom: 3px;
+  color: var(--ink);
+}
+nav button[aria-current] {
+  background: var(--raised);
+  box-shadow: none;
+}
+nav .lucide {
+  width: 17px;
+  height: 17px;
+}
+aside .profile {
+  color: var(--ink);
+  text-align: left;
+  border-radius: 0;
+  padding: 18px 12px;
+}
+aside .profile:hover {
+  background: var(--raised);
+  color: var(--ink);
+}
+.workspace-settings {
+  display: none;
+}
+.workspace-settings[open] {
+  display: grid;
+  gap: 16px;
+  line-height: 1.6;
+}
+.workspace-settings input {
+  display: block;
+  margin-top: 8px;
+  max-width: 100%;
+}
+.workspace-settings input::file-selector-button {
+  background: var(--raised);
+  padding: 6px 10px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+.workspace-settings button.primary {
+  justify-self: start;
+}
+.workspace-settings footer {
+  margin: 0;
+}
+.content {
+  margin: 26px auto;
+}
+.intro .primary,
+.intro .explore7 {
+  padding: 9px 14px;
+  font-size: 13px;
+}
+.intro .explore7 {
+  background: var(--surface);
+  border-color: var(--edge);
+  color: var(--light);
+}
+.intro .explore7:hover {
+  background: var(--selected);
+}
+.metrics {
+  gap: 12px;
+}
+.metric strong {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.7px;
+  font-weight: 620;
+}
+.tools {
+  margin-top: 26px;
+}
+.tools h2 small {
+  margin-left: 6px;
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 13px;
+}
+article.panel {
+  padding: 16px 20px;
+  margin-bottom: 10px;
+}
+.details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 12px;
+}
+.details > .row:first-child {
+  grid-column: 2;
+  grid-row: 1;
+  gap: 12px;
+  margin: 0;
+}
+.details h3 {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  letter-spacing: -0.2px;
+}
+.details h3 svg {
+  color: var(--light);
+}
+.details h3 button {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-weight: 620;
+}
+.details .status,
+.details .demo {
+  background: transparent;
+  padding: 0;
+  font-size: 12px;
+}
+.details p {
+  margin: 0;
+}
+.details .problem {
+  grid-column: 1;
+}
+.details .meta {
+  grid-column: 2;
+  grid-row: 2/4;
+  align-self: stretch;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.details .meta svg {
+  width: 14px;
+}
+.details .progress7 {
+  grid-column: 1/-1;
+  margin: 7px 0 0;
+  border-top: 1px solid var(--edge);
+  padding-top: 9px;
+  gap: 6px 18px;
+}
+.progress7 a {
+  color: var(--soft);
+}
+.progress7 a.ready {
+  color: var(--positive);
+}
+.progress7 .next-step {
+  color: var(--ink);
+  width: 100%;
+}
+.finance .case-tabs {
+  border-radius: 5px;
+  background: var(--raised);
+  padding: 3px;
+  border: 1px solid var(--line);
+}
+.finance .case-tabs button {
+  border-radius: 3px;
+  padding: 8px 13px;
+  font-size: 13px;
+}
+.finance .case-tabs [aria-pressed="true"] {
+  background: var(--surface);
+  color: var(--light);
+  box-shadow: none;
+}
+@media (max-width: 760px) {
+  .details {
+    display: flex;
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .details .meta {
+    flex-direction: row;
+    align-items: center;
+  }
+  .details .progress7 {
+    gap: 5px 12px;
+  }
+}
+.tools {
+  margin-bottom: 12px;
+}
+@media (max-width: 650px) {
+  .tools {
+    gap: 10px;
+  }
+  .content {
+    margin: 18px auto;
+  }
+  .details .meta {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .details > .row:first-child {
+    margin: 0;
+  }
+  .intro > div:last-child {
+    justify-content: flex-start;
+  }
+}

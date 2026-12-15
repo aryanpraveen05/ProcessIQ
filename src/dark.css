@@ -1,0 +1,750 @@
+:root {
+  --app: #09090b;
+  --sidebar: #121216;
+  --surface: #18181f;
+  --raised: #202028;
+  --edge: #2b2b36;
+  --primary: #7c3aed;
+  --accent: #a78bfa;
+  --ink: #f4f4f5;
+  --soft: #a1a1aa;
+  --light: #c4b5fd;
+  --field: #111116;
+  --positive: #72d7ad;
+  --negative: #ff949f;
+  --warning: #f8c77e;
+  --selected: #302647;
+  --line: var(--edge);
+  --muted: var(--soft);
+  color-scheme: dark;
+  background: var(--app);
+  color: var(--ink);
+}
+.nightShell {
+  min-height: 100dvh;
+  background: var(--app);
+  color: var(--ink);
+}
+.nightShell aside,
+.nightShell header {
+  background: var(--sidebar);
+  color: var(--ink);
+  border-color: var(--edge);
+  font-size: 13px;
+}
+.nightShell aside {
+  border-right: 1px solid var(--edge);
+}
+.nightShell .brand {
+  height: 66px;
+  border-bottom: 1px solid var(--edge);
+  font-size: 20px;
+  letter-spacing: -0.6px;
+}
+.brand .iq {
+  color: var(--light);
+}
+.nightShell nav small {
+  color: #9999aa;
+  font-size: 10px;
+  margin: 26px 11px 10px;
+}
+.nightShell nav button {
+  font-size: 13px;
+  color: #bcbcc8;
+  padding: 10px 12px;
+  gap: 12px;
+  margin: 2px 0;
+}
+.nightShell nav button:hover,
+.nightShell .profile:hover {
+  background: var(--raised);
+  color: #fff;
+}
+.nightShell nav button[aria-current] {
+  background: #29213e;
+  color: #e5dcff;
+  box-shadow: inset 2px 0 var(--violet);
+}
+.nightShell nav button[aria-current] svg {
+  color: var(--light);
+}
+.nightShell .profile {
+  border-color: var(--edge);
+  color: #e4e4ea;
+  gap: 10px;
+}
+.nightShell .profile em,
+.nightShell header :is(div, span, button, svg) {
+  color: var(--soft);
+  border-color: var(--edge);
+}
+.nightShell .profile svg:last-child {
+  margin-left: auto;
+  color: var(--soft);
+}
+.nightShell.compact .profile svg:last-child {
+  display: none;
+}
+.nightShell header button:hover,
+.nightShell header button:focus-visible {
+  background: var(--edge);
+}
+.nightShell header button:hover svg {
+  color: white;
+}
+.nightShell header span:before {
+  color: #ddd !important;
+}
+.nightShell header {
+  background: #0f0f13;
+}
+.nightShell header button[aria-expanded] {
+  background: transparent;
+}
+.nightShell main {
+  min-width: 0;
+}
+.nightShell .content {
+  max-width: 1450px;
+  width: 93%;
+  margin: 25px auto 32px;
+}
+.nightShell h1 {
+  font-size: 24px;
+  letter-spacing: -0.7px;
+  margin: 0;
+  font-weight: 590;
+}
+.nightShell .intro p:empty {
+  display: none;
+}
+.nightShell h2 {
+  font-size: 15px;
+  letter-spacing: -0.2px;
+  font-weight: 580;
+}
+.nightShell .panel,
+.nightShell .workspace-settings,
+dialog {
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  box-shadow: none;
+  border-radius: 6px;
+}
+.nightShell .intro button,
+dialog button,
+.workspace-settings button {
+  color: #bdbdc9;
+  font-size: 13px;
+}
+.nightShell .intro button:hover,
+dialog button:hover,
+.workspace-settings button:hover {
+  background: #272732;
+  color: white;
+}
+.nightShell .intro button,
+.nightShell .intro .explore7 {
+  padding: 9px 13px;
+  font-size: 13px;
+  gap: 8px;
+  font-weight: 510;
+}
+.nightShell .intro button svg {
+  width: 15px;
+  height: 15px;
+}
+.nightShell .intro .explore7,
+.nightShell .empty button,
+.workspace-settings footer button,
+dialog footer button {
+  background: #1c1c24;
+  border: 1px solid #393943;
+  color: #e7e7ef;
+}
+.nightShell main .primary,
+.nightShell .workspace-settings button.primary,
+dialog button.primary {
+  background: var(--primary);
+  color: var(--ink);
+  font-weight: 650;
+  border: 1px solid var(--primary);
+}
+.nightShell main .primary:hover,
+.workspace-settings .primary:hover,
+dialog .primary:hover {
+  background: var(--accent);
+  color: var(--app);
+}
+.nightShell main .link,
+dialog .link {
+  color: var(--light);
+}
+dialog .danger {
+  background: #911d35;
+  color: #fff;
+}
+dialog .note,
+.workspace-settings input::file-selector-button {
+  background: #282434;
+  color: #ddd5f4;
+}
+dialog p,
+.workspace-settings p {
+  color: #b0b0bc;
+}
+dialog .optional {
+  color: #aaaab6;
+}
+.nightShell :is(input, select, textarea),
+dialog :is(input, select, textarea),
+.workspace-settings input {
+  background: var(--field);
+  color: #eeeef3;
+  border: 1px solid #34343f;
+  outline-color: var(--light);
+}
+.nightShell :focus-visible,
+dialog :focus-visible,
+.nightShell aside :focus-visible {
+  outline: 2px solid var(--light);
+  outline-offset: 2px;
+}
+.nightShell .quickstart :is(b, h2) {
+  color: var(--ink);
+}
+.nightShell .quickstart {
+  color: #c6c6d2;
+}
+.nightShell .metrics {
+  gap: 0;
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 20px 0 18px;
+}
+.nightShell .metric {
+  border: none;
+  border-radius: 0;
+  padding: 17px 22px;
+  color: #cdccd6;
+  font-size: 13px;
+}
+.nightShell .metric + .metric {
+  border-left: 1px solid var(--edge);
+}
+.nightShell .metric svg {
+  color: #aaa8b9;
+  width: 16px;
+}
+.nightShell .metric strong {
+  color: var(--ink);
+  margin: 9px 0 4px;
+  font-size: 27px;
+  letter-spacing: -0.7px;
+  font-weight: 560;
+}
+.nightShell .metric span,
+.nightShell .metric small {
+  font-size: 12px;
+  color: #a9a9b4;
+}
+.outlook,
+.registry {
+  border: 1px solid var(--edge);
+  background: var(--surface);
+  border-radius: 6px;
+  margin-bottom: 18px;
+  min-width: 0;
+}
+.scopeRow,
+.registry .tools {
+  display: flex;
+  align-items: center;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--edge);
+  gap: 14px;
+  margin: 0;
+}
+.scopeRow select {
+  font-size: 13px;
+  font-weight: 570;
+  padding: 6px 11px;
+  max-width: 50%;
+  text-overflow: ellipsis;
+}
+.scopeRow span {
+  font-size: 13px;
+  color: #b0afbe;
+}
+.scopeRow small {
+  margin-left: auto;
+  color: var(--light);
+  font-size: 12px;
+}
+.plots {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+}
+.plots section {
+  padding: 18px 21px;
+  min-width: 0;
+}
+.plots section + section {
+  border-left: 1px solid var(--edge);
+}
+.plots a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 570;
+}
+.plots a svg {
+  color: var(--soft);
+  width: 16px;
+}
+.plots a:hover,
+.registry a:hover {
+  color: var(--light);
+}
+.plots small,
+.legendDark,
+.cashChart {
+  color: #aaaab8;
+  font-size: 12px;
+  font-weight: 430;
+  letter-spacing: 0;
+}
+.plots .plotEmpty {
+  min-height: 120px;
+  color: var(--light);
+  font-size: 13px;
+}
+.plotValue {
+  font-size: 21px;
+  font-weight: 570;
+  margin-top: 8px;
+  letter-spacing: -0.5px;
+}
+.plotValue small {
+  margin-left: 4px;
+}
+.cashChart {
+  position: relative;
+  margin: 24px 26px 26px 64px;
+  height: 130px;
+  font-variant-numeric: tabular-nums;
+}
+.cashChart svg {
+  height: 100%;
+  width: 100%;
+  overflow: visible;
+  position: absolute;
+}
+.gridline {
+  border-top: 1px dashed #373740;
+  position: absolute;
+  width: 100%;
+}
+.gridline.zero {
+  border-top: 1px solid #555561;
+}
+.gridline span {
+  position: absolute;
+  right: calc(100% + 12px);
+  transform: translateY(-55%);
+  white-space: nowrap;
+}
+.cashPoint {
+  position: absolute;
+  height: 100%;
+}
+.cashPoint span {
+  position: absolute;
+  background: var(--surface);
+  border: 2px solid #b69afe;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.cashPoint small {
+  position: absolute;
+  white-space: nowrap;
+  top: calc(100% + 11px);
+  transform: translateX(-50%);
+}
+.legendDark {
+  display: flex;
+  gap: 16px;
+  margin: 14px 0;
+}
+.legendDark span:before {
+  content: "";
+  display: inline-block;
+  background: #858599;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  margin-right: 7px;
+}
+.legendDark span + span:before,
+.barDark:last-child i {
+  background: var(--accent);
+}
+.measure {
+  font-size: 12px;
+  margin: 12px 0;
+}
+.measure b {
+  font-weight: 500;
+}
+.barDark {
+  display: grid;
+  grid-template-columns: 1fr 78px;
+  gap: 10px;
+  align-items: center;
+  margin: 4px 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: #dddde7;
+}
+.barDark div {
+  background: #282831;
+}
+.barDark i {
+  display: block;
+  height: 8px;
+  background: #858599;
+}
+.registry .tools input,
+.registry .tools select {
+  font-size: 12px;
+  padding-block: 8px;
+}
+.registry .tools input::placeholder {
+  color: #aaaab6;
+}
+.projectScroll {
+  overflow: auto;
+}
+.registry table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.registry th {
+  background: #141419;
+  font-weight: 510;
+  font-size: 12px;
+  color: #adadba;
+  padding: 10px 17px;
+}
+.registry td {
+  border-top: 1px solid var(--edge);
+  padding: 15px 17px;
+  color: #b6b6c2;
+}
+.registry td:first-child {
+  white-space: normal;
+  min-width: 180px;
+  overflow-wrap: anywhere;
+}
+.registry td:first-child button {
+  color: var(--ink);
+  font-weight: 550;
+  text-align: left;
+  display: block;
+  padding: 0;
+  border: 0;
+  overflow-wrap: anywhere;
+}
+.registry td small {
+  display: block;
+  font-size: 12px;
+  margin-top: 4px;
+  color: #acacb8;
+}
+.registry tbody tr:hover {
+  background: #1e1e27;
+}
+.registry .status {
+  padding: 0;
+  background: none;
+  color: #cacada;
+  font-size: 12px;
+}
+.registry .Active {
+  color: #72d7ad;
+}
+.registry .Draft {
+  color: #ebbd73;
+}
+.registry .actionsDark {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 5px;
+}
+.registry th:last-child {
+  text-align: right;
+}
+.registry .actionsDark svg {
+  width: 15px;
+  height: 15px;
+}
+.registry .progress7 {
+  margin: 0;
+  gap: 3px;
+  max-width: 215px;
+}
+.registry .progress7 strong {
+  margin-right: 5px;
+  font-size: 12px;
+  font-weight: 490;
+}
+.registry .progress7 a:not(.next-step) {
+  padding: 7px 0;
+}
+.registry .progress7 i {
+  width: 13px;
+  height: 5px;
+  background: #474755;
+  border-radius: 1px;
+}
+.registry .ready i {
+  background: var(--accent);
+}
+.registry .next-step {
+  white-space: normal;
+  color: var(--light);
+}
+.registry .empty {
+  border: none;
+}
+.registry > a {
+  display: block;
+  padding: 10px 16px;
+  border-top: 1px solid var(--edge);
+}
+.nightShell main .mt-4.link {
+  margin-top: 0;
+  color: #aaaab6;
+  font-size: 12px;
+}
+@media (max-width: 850px) {
+  .plots {
+    grid-template-columns: 1fr;
+  }
+  .plots section + section {
+    border-left: 0;
+    border-top: 1px solid var(--edge);
+  }
+  .scopeRow {
+    flex-wrap: wrap;
+  }
+  .scopeRow select {
+    max-width: 100%;
+  }
+  .scopeRow small {
+    margin: 0;
+  }
+  .registry .tools {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+@media (max-width: 650px) {
+  .nightShell .metric + .metric {
+    border-left: none;
+    border-top: 1px solid var(--edge);
+  }
+  .nightShell .intro button {
+    padding: 8px;
+    font-size: 12px;
+  }
+  .nightShell .intro {
+    gap: 14px;
+  }
+  .cashPoint small {
+    font-size: 10px;
+  }
+  .nightShell .intro > div:last-child {
+    gap: 4px;
+  }
+  .plots section {
+    padding: 15px;
+  }
+  .registry .tools > div {
+    flex-wrap: wrap;
+  }
+  .registry .tools .search {
+    min-width: 0;
+  }
+  .cashChart {
+    margin-left: 55px;
+  }
+}
+.registry .progress7 strong {
+  color: #d4d4df;
+}
+.nightShell .registry .progress7 .next-step {
+  color: var(--light);
+}
+.nightShell .registry .progress7 a:hover i {
+  background: #e2dcff;
+}
+.nightShell .workspace-settings hr {
+  border-color: #373741;
+}
+.nightShell .workspace-settings footer button.primary {
+  color: var(--ink);
+  background: var(--primary);
+}
+.nightShell .workspace-settings button:hover {
+  color: #fff;
+}
+.nightShell .workspace-settings button.primary:hover {
+  color: var(--app);
+  background: var(--accent);
+}
+.nightShell header button[aria-expanded="true"] {
+  background: var(--sidebar);
+}
+html,
+body,
+#root,
+.nightShell main {
+  background: var(--app);
+  color: var(--ink);
+}
+dialog {
+  color-scheme: dark;
+  color: var(--ink);
+}
+option,
+optgroup {
+  background: var(--raised);
+  color: var(--ink);
+}
+::placeholder {
+  color: var(--soft);
+  opacity: 1;
+}
+.nightShell main :is(input, select, textarea):focus,
+dialog :is(input, select, textarea):focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.nightShell main .case-tabs button[aria-pressed="true"] {
+  background: var(--primary);
+  color: var(--ink);
+}
+.nightShell main .case-tabs button:not([aria-pressed="true"]) {
+  color: #cbcbd6;
+}
+.nightShell .board .react-flow {
+  --xy-background-color: var(--app);
+  --xy-controls-button-background-color: var(--raised);
+  --xy-controls-button-color: var(--ink);
+  --xy-controls-button-background-color-hover: var(--selected);
+  --xy-controls-button-border-color: var(--edge);
+  --xy-attribution-background-color: var(--app);
+  --xy-edge-label-background-color: var(--raised);
+  --xy-edge-stroke: var(--light);
+  background: var(--app);
+}
+.board .react-flow__attribution a {
+  color: var(--soft);
+}
+.board .react-flow__edge-textbg {
+  fill: var(--raised);
+  fill-opacity: 1;
+}
+.board .activity {
+  background: var(--raised);
+  border: 1.5px solid #565467;
+  border-radius: 6px;
+}
+.board .selected .activity,
+.mini-map .proposal-change .activity {
+  border: 2px solid var(--accent);
+  background: var(--selected);
+}
+.board .react-flow__edge-path {
+  stroke: var(--light);
+  stroke-width: 2;
+}
+.board .react-flow__handle {
+  background: var(--surface);
+  border-color: var(--light);
+}
+.nightShell .recharts-cartesian-axis-tick-value {
+  fill: #c7c7d3;
+}
+.nightShell .recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: var(--raised) !important;
+  color: var(--ink);
+  border-color: #4d4b5c !important;
+}
+.recharts-pie-sector path {
+  stroke: var(--surface);
+}
+.nightShell .fin-charts .recharts-legend-item-text {
+  color: var(--ink) !important;
+}
+.nightShell .data7 > div {
+  background: var(--raised);
+}
+.nightShell .data7 button {
+  color: var(--light);
+}
+.nightShell .data7 button:hover {
+  background: var(--selected);
+}
+.nightShell .chapter textarea {
+  color: var(--ink);
+  background: var(--field);
+}
+.nightShell .case-work .contents button[aria-current] {
+  color: var(--light);
+  background: var(--selected);
+}
+.nightShell main .panel .demo {
+  color: var(--light);
+}
+.nightShell button:disabled {
+  color: var(--soft);
+  cursor: not-allowed;
+}
+@media print {
+  html,
+  body,
+  #root,
+  .nightShell,
+  .nightShell main {
+    background: white;
+    color: black;
+    color-scheme: light;
+  }
+}
+.nightShell .fin-charts .recharts-cartesian-axis text,
+.nightShell .fin-charts .recharts-cartesian-axis tspan,
+.nightShell .fin-charts .recharts-cartesian-axis-tick-value {
+  fill: #d4d4df !important;
+  font-size: 12px;
+}
+.nightShell .fin-charts .recharts-default-tooltip :is(p, li, span) {
+  color: var(--ink) !important;
+}
+.nightShell .case-work .contents button span {
+  font-size: 12px;
+}
+.nightShell .analysis .overview .panel > svg {
+  background: var(--selected);
+  color: var(--light);
+}
