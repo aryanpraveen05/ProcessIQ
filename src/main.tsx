@@ -1,3 +1,4 @@
+import Landing from "./Landing";
 import { Outlook } from "./Outlook";
 
 import { WorkspaceSettings } from "./WorkspaceSettings";
@@ -437,7 +438,7 @@ function Dashboard({
     </>
   );
 }
-const BusinessCase = lazy(() => import("./BusinessCase"));
+const ScenarioWorkspace = lazy(() => import("./ScenarioWorkspace"));
 const Comparison = lazy(() => import("./Comparison"));
 const Analysis = lazy(() =>
   import("./AnalysisPage").then((m) => ({ default: m.Analysis })),
@@ -510,6 +511,7 @@ function App() {
   function open(id: string) {
     location.hash = "process-builder/" + id;
   }
+  if (!route) return <Landing open={open} />;
   return (
     <div className={"shell nightShell" + (small ? " compact" : "")}>
       <dialog ref={conflict} aria-labelledby="tab-title" onCancel={(e) => e.preventDefault()}>
@@ -518,7 +520,7 @@ function App() {
         <button className="primary" onClick={() => location.reload()}>Reload project</button>
       </dialog>
       <aside>
-        <div className="brand">
+        <a className="brand" href="#" title="Return to ProcessIQ home" aria-label="ProcessIQ home">
           <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
             <path fill="#8B5CF6" d="M2 7 14 1h8l-12 6v17l-8 5z" />
             <path
@@ -530,7 +532,7 @@ function App() {
           <span>
             Process<span className="iq">IQ</span>
           </span>
-        </div>
+        </a>
         {[
           [0, 5],
           [1, 2, 3, 6, 4],
@@ -623,7 +625,7 @@ function App() {
               ) : current === 2 ? (
                 <Analysis key={route} id={route.split("/")[1]} />
               ) : (
-                <BusinessCase
+                <ScenarioWorkspace
                   writing={current === 4}
                   key={route}
                   id={route.split("/")[1]}

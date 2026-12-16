@@ -1,22 +1,9 @@
-.case-tabs,
 .case-actions,
 .doc-tools a {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 6px;
-}
-.case-tabs {
-  border-bottom: 1px solid var(--edge);
-}
-.case-tabs button {
-  border-bottom: 2px solid transparent;
-  border-radius: 0;
-  padding: 10px 14px;
-}
-.case-tabs [aria-pressed="true"] {
-  color: var(--light);
-  border-color: var(--light);
 }
 .case-editor {
   display: grid;

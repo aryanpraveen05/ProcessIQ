@@ -1,16 +1,16 @@
 # ProcessIQ
 
-[Explore ProcessIQ](https://processiq-delta.vercel.app) · Select **Explore Demo** to start.
+[Explore ProcessIQ](https://processiq-delta.vercel.app) · Select **Explore Live Demo** to start.
 
 A business analyst portfolio application for mapping workflows, assessing changes and presenting an investment decision. Visitors can explore a complete example without registering.
 
-![ProcessIQ dashboard with illustrative invoice projections](docs/dark-mode/01-dashboard.png)
+![ProcessIQ landing page and illustrative invoice projections](docs/dark-mode/00-landing.png)
 
 ## The business decision
 
 Should Finance pilot automated invoice matching? A long approval queue can delay payments, but a shorter wait alone does not reduce payroll. ProcessIQ separates processing time, waiting time and the share of released labor capacity that Finance expects to realize.
 
-Choose **Explore Demo** on the dashboard. Follow the illustrative invoice project from the current workflow through the proposed process and financial assumptions. At 75% realization the model projects $51,600 in annual net savings and a 10.47-month payback. These are fictional scenario estimates. [Review the assumptions](docs/11-case-study.md) or [read the sample business case](ProcessIQ-Invoice-Business-Case.pdf).
+Choose **Explore Live Demo** on the landing page. Follow the illustrative invoice project from the current workflow through the proposed process and financial assumptions. At 75% realization the model projects $51,600 in annual net savings and a 10.47-month payback. These are fictional scenario estimates. [Review the assumptions](docs/11-case-study.md) or [read the sample business case](ProcessIQ-Invoice-Business-Case.pdf).
 
 ## Product walkthrough
 

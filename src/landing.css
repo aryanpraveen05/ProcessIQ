@@ -1,0 +1,296 @@
+.landing {
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.55;
+}
+.landing svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+.siteWidth {
+  width: min(1230px, 90%);
+  margin: auto;
+}
+.siteBar {
+  border-bottom: 1px solid var(--edge);
+}
+.siteBar .siteWidth,
+.siteLinks,
+.siteBar a,
+.entry,
+.privacy,
+.productView figcaption,
+.previewSwitch {
+  display: flex;
+  align-items: center;
+}
+.siteBar .brand {
+  padding: 0;
+  margin-right: auto;
+  font-size: 21px;
+}
+.siteBar button,
+.siteBar a {
+  font-size: 14px;
+  color: #dadade;
+  font-weight: 500;
+  gap: 8px;
+}
+.siteBar .siteWidth > button,
+.siteBar a {
+  border: 1px solid #393941;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+.siteLinks {
+  gap: 18px;
+  margin-right: 32px;
+}
+.siteBar a:hover {
+  background: var(--raised);
+}
+.intro {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 5%;
+  align-items: center;
+  padding: clamp(55px, 6vw, 94px) 0;
+}
+.eyebrow {
+  color: var(--light);
+  font-size: 12px;
+  letter-spacing: 1.65px;
+  font-weight: 620;
+  text-transform: uppercase;
+}
+.landing h1 {
+  font-size: clamp(36px, 4vw, 55px);
+  font-weight: 590;
+  letter-spacing: -0.056em;
+  line-height: 1.115;
+  margin: 21px 0 23px;
+}
+.landing h1 span {
+  color: var(--light);
+}
+.landing p {
+  font-size: 16px;
+  color: #b6b6c1;
+  line-height: 1.65;
+  max-width: 65ch;
+  margin: 0;
+}
+.intro p {
+  max-width: 54ch;
+  font-size: clamp(16px, 1.25vw, 18px);
+}
+.entry {
+  gap: 12px;
+  margin: 31px 0 17px;
+  flex-wrap: wrap;
+}
+.entry button {
+  font-size: 15px;
+  padding: 12px 19px;
+  border: 1px solid #393941;
+  color: var(--ink);
+  border-radius: 6px;
+  background: var(--surface);
+}
+.entry .primary {
+  background: var(--primary);
+  border-color: #8b5cf6;
+  color: white;
+}
+.entry button:hover {
+  filter: brightness(1.14);
+}
+.privacy,
+.byline {
+  gap: 8px;
+  color: var(--soft);
+  font-size: 13px;
+}
+.productView {
+  overflow: hidden;
+  background: #111115;
+  border: 1px solid #35353f;
+  border-radius: 10px;
+}
+.productView figcaption {
+  border-bottom: 1px solid var(--edge);
+  gap: 9px;
+  padding: 13px 17px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.productView figcaption svg {
+  color: var(--accent);
+}
+.productView figcaption span {
+  margin-left: auto;
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 450;
+}
+.screen {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1.53;
+  background: var(--app);
+}
+.screen img {
+  position: absolute;
+  max-width: none;
+}
+.screen img[src="/map.png"] {
+  height: 135%;
+  top: -23%;
+  left: 50%;
+  transform: translateX(-54.8%);
+  clip-path: inset(0 25% 0 33%);
+}
+.screen img[src="/analysis.png"] {
+  width: 124%;
+  left: -23%;
+  top: -102%;
+  clip-path: inset(46.8% 0 24.6% 0);
+}
+.screen img[src="/forecast.png"] {
+  width: 124%;
+  left: -23%;
+  top: -145%;
+  clip-path: inset(52% 0 15.8% 0);
+}
+.previewSwitch {
+  border-top: 1px solid var(--edge);
+  justify-content: center;
+  gap: 20px;
+}
+.previewSwitch button {
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+  padding: 13px 6px;
+  font-size: 13px;
+}
+.previewSwitch [aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--light);
+}
+.landing h2 {
+  font-size: 27px;
+  letter-spacing: -0.035em;
+  font-weight: 580;
+  margin: 0 0 26px;
+}
+#capabilities,
+#invoice,
+.byline {
+  border-top: 1px solid var(--edge);
+  padding: 40px 0 54px;
+}
+.capGrid,
+.landing dl {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px 48px;
+}
+.capGrid > div {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  column-gap: 14px;
+  align-items: center;
+}
+.capGrid svg {
+  color: var(--accent);
+  width: 22px;
+  height: 22px;
+}
+.capGrid h3 {
+  font-size: 17px;
+  letter-spacing: -0.02em;
+  font-weight: 570;
+}
+.capGrid p {
+  grid-column: 2;
+  font-size: 14px;
+  margin-top: 5px;
+}
+#invoice h2 {
+  margin: 10px 0;
+}
+#invoice p {
+  max-width: 83ch;
+}
+.landing dl {
+  margin: 26px 0;
+  padding: 25px 30px;
+  background: var(--sidebar);
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+}
+.landing dt {
+  color: var(--soft);
+}
+.landing dd {
+  font-size: 27px;
+  font-weight: 560;
+  letter-spacing: -0.035em;
+}
+#invoice button {
+  color: var(--light);
+  padding-left: 0;
+}
+.landing .byline {
+  padding: 24px 0;
+}
+@media (max-width: 960px) {
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    padding: 44px 0;
+  }
+  .intro h1 {
+    font-size: clamp(27px, 7.9vw, 55px);
+  }
+  .productView,
+  .intro p {
+    max-width: 620px;
+  }
+  .capGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .siteLinks {
+    display: none;
+  }
+}
+@media (max-width: 630px) {
+  .capGrid,
+  .landing dl {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .siteBar .brand {
+    gap: 4px;
+    font-size: 17px;
+  }
+  .siteBar img {
+    width: 24px;
+  }
+  .siteBar a,
+  .siteBar .siteWidth > button {
+    font-size: 12px;
+    padding: 7px;
+  }
+  .entry button {
+    font-size: 13px;
+    padding: 11px 9px;
+  }
+  .previewSwitch {
+    gap: 6px;
+  }
+  .privacy {
+    font-size: 12px;
+  }
+}

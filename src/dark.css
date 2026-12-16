@@ -640,13 +640,6 @@ dialog :is(input, select, textarea):focus {
   outline: 2px solid var(--accent);
   outline-offset: 1px;
 }
-.nightShell main .case-tabs button[aria-pressed="true"] {
-  background: var(--primary);
-  color: var(--ink);
-}
-.nightShell main .case-tabs button:not([aria-pressed="true"]) {
-  color: #cbcbd6;
-}
 .nightShell .board .react-flow {
   --xy-background-color: var(--app);
   --xy-controls-button-background-color: var(--raised);

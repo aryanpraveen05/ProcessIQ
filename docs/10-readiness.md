@@ -1,6 +1,6 @@
 # Release assessment
 
-[Explore ProcessIQ](https://processiq-delta.vercel.app) · Published on Vercel Hobby from the reviewed app files at commit aebffe8. The Vercel CLI deployed the static application directly. GitHub pushes do not automatically deploy. The checked-in vercel.json selects Vite, npm ci, npm run build and dist as the output. No secrets, API, database, custom domain or route rewrites are needed. Hash routes load through the root document.
+[Explore ProcessIQ](https://processiq-delta.vercel.app) · Published on Vercel Hobby. The Vercel CLI deployed the static application directly. GitHub pushes do not automatically deploy. The checked-in vercel.json selects Vite, npm ci, npm run build and dist as the output. No secrets, API, database, custom domain or route rewrites are needed. Hash routes load through the root document.
 
 The public HTTPS site passed the Chrome journey, title and favicon checks. Repeat these after future releases. Local projects do not automatically transfer to a hosted origin.
 

@@ -20,10 +20,11 @@ export const demo: Project = {
   updated: Date.now(),
 };
 const key = "processiq.projects.v1";
-export function loadProjects(): Project[] | null {
+export function loadProjects(seedDemo = true): Project[] | null {
   try {
     const raw = localStorage.getItem(key);
     if (raw === null) {
+      if (!seedDemo) return [];
       saveProjects([demo]);
       return [demo];
     }
