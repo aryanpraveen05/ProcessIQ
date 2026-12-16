@@ -40,4 +40,4 @@ Pilot matching on a controlled invoice sample. Compare manual minutes, approval 
 
 ## Interview walkthrough
 
-Open the invoice example, locate the approval delay in Process Analysis, then show the matching change in Scenario Comparison. In Financial Analysis, explain the 75% assumption before opening the executive PDF. Use the [calculation notes](08-rules.md) to reconcile the numbers and the [traceability matrix](04-RTM.md) to explain how requirements were tested.
+Choose **Explore Live Demo**, locate the approval delay in Process Analysis, then show the matching change in Scenario Comparison. In Financial Analysis, explain the 75% assumption before choosing **Prepare Business Case** and **Preview & export**. Use the [calculation notes](08-rules.md) to reconcile the numbers and the [traceability matrix](04-RTM.md) to explain how requirements were tested.

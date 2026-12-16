@@ -6,10 +6,11 @@ The analyst owns the model. Department leads validate timings and handoffs. Fina
 
 | ID | Required outcome | Evidence of success |
 |---|---|---|
+| B0 | Let a visitor evaluate the product without registration | The landing page opens the invoice demo, starts a blank project or returns to saved projects |
 | B1 | Keep projects independent and easy to revisit | Reload and restore preserve a separate project |
 | B2 | Document the current process and identify review priorities | A long queue is traceable to its owner and activity |
 | B3 | Evaluate alternatives safely | Proposed changes leave the baseline unchanged |
 | B4 | Defend an investment estimate | Independent calculations reconcile to the forecast and dashboard |
 | B5 | Communicate the decision | Export includes assumptions, risks, KPIs and the selected proposal |
 
-Scope covers single-browser assessment through decision support. Production monitoring, approvals, collaboration and proof of realized savings remain outside scope. Use synthetic examples for portfolio presentations. No paid services or public release in this phase.
+Scope covers single-browser assessment through decision support. Production monitoring, approvals, collaboration and proof of realized savings remain outside scope. Use synthetic examples for portfolio presentations. The public site runs on Vercel Hobby. No account or paid infrastructure is required.

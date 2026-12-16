@@ -1,6 +1,6 @@
 # Analyst guide
 
-1. Choose Explore Live Demo to open Invoice Approval Optimization, or Start a Project to create a workflow with just a name. Continue Workspace opens the dashboard when projects exist in this browser. Select the ProcessIQ logo to return home. Organization is optional. The new Active project opens in the builder. Use Project Details there or in Business Case to add the business problem and improvement objective or change status. On the dashboard, use the pencil to edit details.
+1. Choose Explore Live Demo to open Invoice Approval Optimization, or Start a Project to create a workflow with just a name. Continue Workspace opens the dashboard when projects exist in this browser. Select the ProcessIQ logo to return home. Organization is optional. The new Active project opens in the builder. Use Project Details there or in Business Case to add the business problem and improvement objective or change status. On the dashboard, use [New Project](dark-mode/modal.png) to create another project or the pencil to edit details.
 2. To return to a map, choose Open project. Select its name for the overview. Add Start, Task and End. Select each source and choose Connect to. Use Decision for alternatives. Enter owner, minutes, hourly rate and mode. Enter explicit zeros for known free or instantaneous steps.
 3. Choose Analyze process. Review the largest waits and confirm causes with owners. Adjust thresholds only when justified. Open a finding to correct its source.
 4. Choose Scenario Comparison and New scenario. Describe the change, assumptions and benefits. Edit workflow changes the proposed copy. Return to comparison and check both improvements and tradeoffs.
@@ -10,7 +10,7 @@
 
 ## Dashboard and activity readiness
 
-Choose **Explore Demo** to open the illustrative invoice map. It uses the existing demo and retains edits. If the example was deleted, confirm restoration. To start over, Restore invoice demo replaces only the example.
+On the dashboard, choose **Explore Demo** to open the illustrative invoice map. It uses the existing demo and retains edits. If the example was deleted, the dashboard asks for confirmation. Explore Live Demo on the landing page adds the missing example directly. To start over, Restore invoice demo replaces only the example.
 
 Each project has five clickable readiness checks. They reflect saved inputs for the dashboard scenario, or the first scenario when none is selected. Hover for guidance. They do not indicate approval or measured success.
 

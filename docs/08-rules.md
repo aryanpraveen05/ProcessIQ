@@ -2,7 +2,7 @@
 
 ## Reference intake case
 
-Build Start → Review (Task) → End. Use Ops and Manual throughout. Enter zero for all three numeric fields on the endpoints. Review takes 30 minutes, waits 90 minutes and costs $40/hour. Change only the proposed Review to 15 minutes and 30 minutes waiting.
+Build Start → Review (Task) → End. Leave Start and End as structural boundaries. Set Review to Manual in Ops. Review takes 30 minutes, waits 90 minutes and costs $40/hour. Change only the proposed Review to 15 minutes and 30 minutes waiting.
 
 | Measure | Independent calculation |
 |---|---|
@@ -22,11 +22,11 @@ A blank is unknown. Combined map totals include alternatives. Single execution f
 
 ## Illustrative invoice check
 
-Both maps use 90% payment and 10% correction. Current cost per invoice is 12 × 32 / 60 + 5 × 60 / 60 + 0.1 × 8 × 32 / 60. Automated matching removes the first term. Multiply unrounded amounts by 12,000 for $141,920 and $65,120. Annual net = $76,800 × 75% + $3,000 − $9,000 = $51,600. Three years less $45,000 yields $109,800 or 244%. Year one yields $6,600 or 14.67%. Payback is 10.47 months. Mapped waiting falls from 690 to 215 minutes across branches. This is not elapsed time for an individual invoice.
+Both maps use 90% payment and 10% correction. Current cost per invoice is 12 × 32 / 60 + 5 × 60 / 60 + 0.1 × 8 × 32 / 60. Automated matching removes the first term. Multiply unrounded amounts by 12,000 for $141,920 and $65,120. Annual net = $76,800 × 75% + $3,000 − $9,000 = $51,600. Three years less $45,000 yields $109,800 or 244%. Cumulative impact at years 0–3 is −$45,000, $6,600, $58,200 and $109,800. Year one ROI is 14.67%. Payback is 10.47 months. Mapped waiting falls from 690 to 215 minutes across branches. This is not elapsed time for an individual invoice.
 
 ## Structural markers
 
-Start and End without a mode, positive processing time or positive rate are boundaries. Their labor and processing are zero and a recorded wait is retained. They count as mapped activities but are excluded from manual and automated counts. Selecting a mode or recording work restores normal data requirements. Existing populated activities retain their values.
+Start and End without a mode, positive processing time or positive rate are boundaries. Their labor and processing are zero and a recorded wait is retained. They count as mapped activities but are excluded from manual and automated counts. A mode with explicit zero processing and zero cost still counts as a boundary. A positive processing time or rate triggers normal work requirements. Existing populated activities retain their values.
 
 ### Report reconciliation
 

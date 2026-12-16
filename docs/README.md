@@ -1,7 +1,7 @@
 # ProcessIQ | Release review
-15 December 2026 · [Explore ProcessIQ](https://processiq-delta.vercel.app) · Public release
-[Portfolio case study — Should Finance pilot automated invoice matching?](11-case-study.md)
+[Explore ProcessIQ](https://processiq-delta.vercel.app) · Public release · [Latest audit](06-results.md)
 
+[Portfolio case study — Should Finance pilot automated invoice matching?](11-case-study.md)
 
 For an interview, start with the business need, trace a requirement through testing, then show the decision brief. For acceptance, use the plan and record actual observations in the register.
 
